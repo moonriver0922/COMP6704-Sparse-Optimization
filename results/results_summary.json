@@ -1,0 +1,346 @@
+{
+  "lasso_well": {
+    "name": "Well-Conditioned",
+    "n": 600,
+    "d": 200,
+    "lam": 0.18701,
+    "f_star": 5.980504,
+    "kappa": 12.7,
+    "metrics": {
+      "SubGD": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 0.05003569126978746,
+        "test_mse": 0.9511,
+        "nnz": 146,
+        "support_f1": 0.2924,
+        "restarts": null
+      },
+      "ISTA": {
+        "iters_to_1e-6": 22,
+        "time_to_1e-6_ms": 1.24,
+        "final_gap": 1e-16,
+        "test_mse": 0.9374,
+        "nnz": 25,
+        "support_f1": 1.0,
+        "restarts": null
+      },
+      "FISTA": {
+        "iters_to_1e-6": 22,
+        "time_to_1e-6_ms": 1.25,
+        "final_gap": 1e-16,
+        "test_mse": 0.9374,
+        "nnz": 25,
+        "support_f1": 1.0,
+        "restarts": null
+      },
+      "CCD": {
+        "iters_to_1e-6": 5,
+        "time_to_1e-6_ms": 2.35,
+        "final_gap": 1e-16,
+        "test_mse": 0.9374,
+        "nnz": 25,
+        "support_f1": 1.0,
+        "restarts": null
+      },
+      "ADMM": {
+        "iters_to_1e-6": 16,
+        "time_to_1e-6_ms": 4.29,
+        "final_gap": 1e-16,
+        "test_mse": 0.9374,
+        "nnz": 25,
+        "support_f1": 1.0,
+        "restarts": null
+      },
+      "AR-FISTA": {
+        "iters_to_1e-6": 8,
+        "time_to_1e-6_ms": 0.61,
+        "final_gap": 1.199040866595169e-13,
+        "test_mse": 0.9374,
+        "nnz": 25,
+        "support_f1": 1.0,
+        "restarts": 13
+      }
+    }
+  },
+  "lasso_ill": {
+    "name": "Ill-Conditioned",
+    "n": 600,
+    "d": 500,
+    "lam": 0.1829,
+    "f_star": 7.215401,
+    "kappa": 11606.87,
+    "metrics": {
+      "SubGD": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 0.9580202353446587,
+        "test_mse": 4.327,
+        "nnz": 116,
+        "support_f1": 0.411,
+        "restarts": null
+      },
+      "ISTA": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 9.69738445455448e-06,
+        "test_mse": 1.1613,
+        "nnz": 40,
+        "support_f1": 0.8571,
+        "restarts": null
+      },
+      "FISTA": {
+        "iters_to_1e-6": 296,
+        "time_to_1e-6_ms": 118.25,
+        "final_gap": 3.44576456257073e-09,
+        "test_mse": 1.1579,
+        "nnz": 40,
+        "support_f1": 0.8571,
+        "restarts": null
+      },
+      "CCD": {
+        "iters_to_1e-6": 31,
+        "time_to_1e-6_ms": 39.29,
+        "final_gap": 1e-16,
+        "test_mse": 1.158,
+        "nnz": 40,
+        "support_f1": 0.8571,
+        "restarts": null
+      },
+      "ADMM": {
+        "iters_to_1e-6": 62,
+        "time_to_1e-6_ms": 44.2,
+        "final_gap": 1e-16,
+        "test_mse": 1.158,
+        "nnz": 40,
+        "support_f1": 0.8571,
+        "restarts": null
+      },
+      "AR-FISTA": {
+        "iters_to_1e-6": 53,
+        "time_to_1e-6_ms": 20.35,
+        "final_gap": 1e-16,
+        "test_mse": 1.158,
+        "nnz": 40,
+        "support_f1": 0.8571,
+        "restarts": 12
+      }
+    }
+  },
+  "lasso_large": {
+    "name": "Large-Scale",
+    "n": 2000,
+    "d": 1000,
+    "lam": 0.19573,
+    "f_star": 12.621137,
+    "kappa": 675.31,
+    "metrics": {
+      "SubGD": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 1.3811968809789548,
+        "test_mse": 6.2815,
+        "nnz": 188,
+        "support_f1": 0.4118,
+        "restarts": null
+      },
+      "ISTA": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 1.1468128775504738e-06,
+        "test_mse": 2.7416,
+        "nnz": 58,
+        "support_f1": 0.9074,
+        "restarts": null
+      },
+      "FISTA": {
+        "iters_to_1e-6": 225,
+        "time_to_1e-6_ms": 334.77,
+        "final_gap": 4.051837976248862e-09,
+        "test_mse": 2.7404,
+        "nnz": 58,
+        "support_f1": 0.9074,
+        "restarts": null
+      },
+      "ADMM": {
+        "iters_to_1e-6": 46,
+        "time_to_1e-6_ms": 177.14,
+        "final_gap": 1e-16,
+        "test_mse": 2.7405,
+        "nnz": 58,
+        "support_f1": 0.9074,
+        "restarts": null
+      },
+      "AR-FISTA": {
+        "iters_to_1e-6": 49,
+        "time_to_1e-6_ms": 83.16,
+        "final_gap": 1e-16,
+        "test_mse": 2.7405,
+        "nnz": 58,
+        "support_f1": 0.9074,
+        "restarts": 7
+      }
+    }
+  },
+  "logistic": {
+    "n": 1500,
+    "d": 400,
+    "lam": 0.00705,
+    "f_star": 0.360322,
+    "metrics": {
+      "SubGD": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 0.026357713588524345,
+        "test_acc": 86.67,
+        "nnz": 151,
+        "support_f1": 0.3204,
+        "restarts": null
+      },
+      "ISTA": {
+        "iters_to_1e-6": null,
+        "time_to_1e-6_ms": null,
+        "final_gap": 4.6723471565535135e-05,
+        "test_acc": 88.93,
+        "nnz": 89,
+        "support_f1": 0.4874,
+        "restarts": null
+      },
+      "FISTA": {
+        "iters_to_1e-6": 211,
+        "time_to_1e-6_ms": 142.34,
+        "final_gap": 2.102373747314701e-08,
+        "test_acc": 88.8,
+        "nnz": 91,
+        "support_f1": 0.4793,
+        "restarts": null
+      },
+      "AR-FISTA": {
+        "iters_to_1e-6": 37,
+        "time_to_1e-6_ms": 29.35,
+        "final_gap": 1e-16,
+        "test_acc": 88.8,
+        "nnz": 91,
+        "support_f1": 0.4793,
+        "restarts": 11
+      }
+    }
+  },
+  "scaling": {
+    "dims": [
+      200,
+      500,
+      1000,
+      1500
+    ],
+    "times_ms": {
+      "FISTA": [
+        7.57,
+        21.4,
+        42.93,
+        67.34
+      ],
+      "ADMM": [
+        7.44,
+        28.43,
+        83.33,
+        236.95
+      ],
+      "AR-FISTA": [
+        3.71,
+        7.03,
+        10.12,
+        18.56
+      ]
+    }
+  },
+  "lambda_sensitivity": {
+    "ratios": [
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "iters": {
+      "ISTA": [
+        1046,
+        968,
+        915,
+        901,
+        751
+      ],
+      "FISTA": [
+        301,
+        296,
+        327,
+        312,
+        225
+      ],
+      "ADMM": [
+        66,
+        62,
+        64,
+        74,
+        85
+      ],
+      "AR-FISTA": [
+        71,
+        53,
+        52,
+        49,
+        33
+      ]
+    }
+  },
+  "admm_rho_sensitivity": {
+    "rhos": [
+      0.02,
+      0.1,
+      0.5,
+      1.0,
+      2.5,
+      10.0,
+      30.0
+    ],
+    "iters": [
+      2000,
+      458,
+      90,
+      62,
+      156,
+      619,
+      1852
+    ],
+    "ar_fista_ref": 53
+  },
+  "ablation": {
+    "FISTA (fixed L)": {
+      "iters_to_1e-6": 296,
+      "time_to_1e-6_ms": 83.06,
+      "restarts": 0
+    },
+    "FISTA + Backtrack": {
+      "iters_to_1e-6": 114,
+      "time_to_1e-6_ms": 36.51,
+      "restarts": 0
+    },
+    "Func-Restart FISTA": {
+      "iters_to_1e-6": 64,
+      "time_to_1e-6_ms": 20.39,
+      "restarts": 134
+    },
+    "AR-FISTA (Grad-Restart)": {
+      "iters_to_1e-6": 53,
+      "time_to_1e-6_ms": 16.74,
+      "restarts": 6
+    }
+  },
+  "signal_recovery_mse": {
+    "SubGD": 0.052559,
+    "ISTA": 0.016196,
+    "FISTA": 0.000952,
+    "ADMM": 0.000774,
+    "AR-FISTA": 0.000775
+  }
+}
